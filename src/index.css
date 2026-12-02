@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Vazirmatn, Tahoma, "Segoe UI", sans-serif;
+  background: #040a18;
+  color: #e5edf8;
+  direction: rtl;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(125, 180, 255, 0.28); border-radius: 8px; }
+.glass { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(14px); }
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-22px) } }
+.floaty { animation: floaty 7s ease-in-out infinite; }
+input[type="range"] { accent-color: #38bdf8; }
